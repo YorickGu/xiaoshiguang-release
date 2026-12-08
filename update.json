@@ -1,11 +1,11 @@
 {
-  "versionCode": 239,
-  "versionName": "3.1.123",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk",
+  "versionCode": 240,
+  "versionName": "3.1.124",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk"
   ],
-  "sha256": "c32e73ab9cb48a974e2fe7d6c4109071705de88d87689a55d2bc4480c331e76a",
-  "changelog": "V7 体验打磨：AI 对话记录页重做为按时间分组的会话列表，支持置顶与全部／已置顶／含待办与共读筛选，会话可重命名和删除，底部新增「开启新对话」悬浮胶囊；「我与家庭」页重做为松烟绿家庭封面卡（成员／资料／成长片段计数）、横滑成员档案卡与双列重要日期；「成长手账」页改为成长片段计数头卡、筛选胶囊与按月分组的暖影时间轴，侧边栏新增「成长片段」入口。"
+  "sha256": "61c86e4a04f93b1194636665f839564c853099bd933ac8141d5c435d98c800f7",
+  "changelog": "V7 视觉统一：侧边栏精简为「家庭与生活」「书房与收藏」两组圆角白卡，图标配上淡彩色标底，设置行显示当前版本号；全局页头与搜索框统一为暖影圆角胶囊与宋体标题；「睡前聆听」全屏播放器改用暖琥珀夜间配色，大圆播放键与定时、队列操作条更清晰；知识收藏卡、家庭记录页同步换上暖影圆角与朱砂勾选，家庭页新增「家庭账本」入口。"
 }
