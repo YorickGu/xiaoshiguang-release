@@ -1,11 +1,11 @@
 {
-  "versionCode": 237,
-  "versionName": "3.1.121",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk",
+  "versionCode": 238,
+  "versionName": "3.1.122",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk"
   ],
-  "sha256": "bf876c19e886fffa302e34e67ae78bd27ee8c0a530bf5e298c1621f4a9c3727e",
-  "changelog": "V7「暖纸与微光」整体换肤：全新配色体系，日间暖纸与深夜月光双主题、暖绿主色与米纸底；今日首页重做为本周共读节奏、近期待办折叠卡、最近共读主卡与接着听音频卡，并支持直接打卡记录；侧边栏重做为顶部个人家庭卡与三组导航（生活与家庭、共读与聆听、知识与发现），新增小红书直搜入口；AI 首页可切换「问拾光 / 搜小红书」提问；设置页重组为账号与家庭、AI 与扩展能力、应用与数据三段，外观支持浅色、深色、跟随系统三态即时切换。"
+  "sha256": "82687d98c60e945fa746ea98458fc0eca276eb87416268a5f405e50fd5d876c3",
+  "changelog": "V7 视觉打磨：今日页日期与问候上移进顶栏，首页共读节奏、待办与最近共读卡片改用暖色微光阴影与发丝描边，留白更紧凑；AI 首页输入栏重做为胶囊样式，问拾光与搜小红书模式切换时发送键与光标同步换色，语音与加号按钮改为中性色；启动图标重做为深绿底翻开书页、暖月与星光图案，并同步自适应与单色图标。"
 }
