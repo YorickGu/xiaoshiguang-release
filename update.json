@@ -1,11 +1,11 @@
 {
-  "versionCode": 238,
-  "versionName": "3.1.122",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk",
+  "versionCode": 239,
+  "versionName": "3.1.123",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.122/xiaoshiguang-v3.1.122-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.123/xiaoshiguang-v3.1.123-release.apk"
   ],
-  "sha256": "82687d98c60e945fa746ea98458fc0eca276eb87416268a5f405e50fd5d876c3",
-  "changelog": "V7 视觉打磨：今日页日期与问候上移进顶栏，首页共读节奏、待办与最近共读卡片改用暖色微光阴影与发丝描边，留白更紧凑；AI 首页输入栏重做为胶囊样式，问拾光与搜小红书模式切换时发送键与光标同步换色，语音与加号按钮改为中性色；启动图标重做为深绿底翻开书页、暖月与星光图案，并同步自适应与单色图标。"
+  "sha256": "c32e73ab9cb48a974e2fe7d6c4109071705de88d87689a55d2bc4480c331e76a",
+  "changelog": "V7 体验打磨：AI 对话记录页重做为按时间分组的会话列表，支持置顶与全部／已置顶／含待办与共读筛选，会话可重命名和删除，底部新增「开启新对话」悬浮胶囊；「我与家庭」页重做为松烟绿家庭封面卡（成员／资料／成长片段计数）、横滑成员档案卡与双列重要日期；「成长手账」页改为成长片段计数头卡、筛选胶囊与按月分组的暖影时间轴，侧边栏新增「成长片段」入口。"
 }
