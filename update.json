@@ -1,11 +1,11 @@
 {
-  "versionCode": 240,
-  "versionName": "3.1.124",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk",
+  "versionCode": 241,
+  "versionName": "3.1.125",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.124/xiaoshiguang-v3.1.124-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk"
   ],
-  "sha256": "61c86e4a04f93b1194636665f839564c853099bd933ac8141d5c435d98c800f7",
-  "changelog": "V7 视觉统一：侧边栏精简为「家庭与生活」「书房与收藏」两组圆角白卡，图标配上淡彩色标底，设置行显示当前版本号；全局页头与搜索框统一为暖影圆角胶囊与宋体标题；「睡前聆听」全屏播放器改用暖琥珀夜间配色，大圆播放键与定时、队列操作条更清晰；知识收藏卡、家庭记录页同步换上暖影圆角与朱砂勾选，家庭页新增「家庭账本」入口。"
+  "sha256": "b24a0c22091a74e037be04cd063dcc3cb8bfdf85043f02abb6c523a81fb996df",
+  "changelog": "家庭页升级为「家庭档案与账本」：新增家庭证件保险箱，账本支持多账本、预算与分类筛选；书架新增网格/列表切换、按书名排序、书籍详情与批量选择；音频曲库新增曲库专辑视图与 AI 曲库助手，支持一键导入并按名称或文件夹分组；首页「今晚共读」卡重做，读书打卡与专注计时更顺手；AI 输入区新增相机取景拍摄与相册选择；设置页展示家庭云同步与账号状态。"
 }
