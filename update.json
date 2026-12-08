@@ -1,11 +1,11 @@
 {
-  "versionCode": 236,
-  "versionName": "3.1.120",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.120/xiaoshiguang-v3.1.120-release.apk",
+  "versionCode": 237,
+  "versionName": "3.1.121",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.120/xiaoshiguang-v3.1.120-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.120/xiaoshiguang-v3.1.120-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.121/xiaoshiguang-v3.1.121-release.apk"
   ],
-  "sha256": "b878a6307b4729cdd99b2937abd1f5dc031755cce1724372c4089f67f46933ca",
-  "changelog": "家庭与记录页按新稿原生重做：侧栏改为家庭、记事、日程、待办，新增记录总览；记事、日程、待办共用统一新建表单，支持照片附件、日期与提醒设置、草稿断点续写，保存后回到列表并可继续新建；家庭页补成员简介与资料登记日期，成员卡片、资料详情展示新字段，服务端按 profile=2 分级下发新字段，旧客户端读写不受影响。"
+  "sha256": "bf876c19e886fffa302e34e67ae78bd27ee8c0a530bf5e298c1621f4a9c3727e",
+  "changelog": "V7「暖纸与微光」整体换肤：全新配色体系，日间暖纸与深夜月光双主题、暖绿主色与米纸底；今日首页重做为本周共读节奏、近期待办折叠卡、最近共读主卡与接着听音频卡，并支持直接打卡记录；侧边栏重做为顶部个人家庭卡与三组导航（生活与家庭、共读与聆听、知识与发现），新增小红书直搜入口；AI 首页可切换「问拾光 / 搜小红书」提问；设置页重组为账号与家庭、AI 与扩展能力、应用与数据三段，外观支持浅色、深色、跟随系统三态即时切换。"
 }
