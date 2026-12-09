@@ -1,11 +1,11 @@
 {
-  "versionCode": 244,
-  "versionName": "3.1.128",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.128/xiaoshiguang-v3.1.128-release.apk",
+  "versionCode": 245,
+  "versionName": "3.1.129",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.128/xiaoshiguang-v3.1.128-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.128/xiaoshiguang-v3.1.128-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk"
   ],
-  "sha256": "8b7f43ce12b3e0640ea34b9ed7fe7566f399fb721eda4d8262ae5362491ce3b5",
-  "changelog": "支持导入微信公众号文章与 B 站视频/收藏夹，新增小红书、微信剪藏、B 站平台登录态管理；助手输入区改为 AI/小红书/B站/微信 模式卡片并支持链接一键剪藏，AI 助手设置、账号与家庭设置升级为 V7 分组视觉，新增睡前听完本集停止。"
+  "sha256": "f6b75a4456a181a762fa55ac973f1ecfd6b282e1dffde2547c980ec88cf752be",
+  "changelog": "AI 智能整理曲库升级：新增按内容类别、按音频名称、双维整理三种方式，范围可选未分类/新增/全部；建议清单支持分组展开、逐首勾选与全选，可在按名称专辑/按内容类别两种视角间切换，单曲可微调类别与专辑后批量应用。"
 }
