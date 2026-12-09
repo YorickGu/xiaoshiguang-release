@@ -1,11 +1,11 @@
 {
-  "versionCode": 242,
-  "versionName": "3.1.126",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk",
+  "versionCode": 243,
+  "versionName": "3.1.127",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.127/xiaoshiguang-v3.1.127-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.127/xiaoshiguang-v3.1.127-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.127/xiaoshiguang-v3.1.127-release.apk"
   ],
-  "sha256": "44d448e3f8c1cd8bf145f42dfa499d77c50e8c0026fc8b79c35b500dfcb2a898",
-  "changelog": "音频曲库升级 DeepSeek AI 曲库助手：按语义自动识别并归入专辑，分类预览支持引擎标识、待归类筛选与手动微调；曲库新增按场景分类筛选；阅读时间页重做为月度阅读总览卡、补记入口与阅读记录卡片；家庭档案新增事项/生日/资料到期提醒；共读计时与家庭页视觉统一。"
+  "sha256": "6206a6cb4e9737517fd431ffb81bec2511f7114d5434f41bd60376f992473e70",
+  "changelog": "音频 AI 分类支持跟随已选模型提供方，可按仅未分类/仅新增/全部三种范围分类，并新增来源文件夹 AI 重分类与一键清理闲置文件夹；设置页改为 V7 分组导航视觉，补充睡前播放与家庭待办提醒开关。"
 }
