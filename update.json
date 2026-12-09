@@ -1,11 +1,11 @@
 {
-  "versionCode": 245,
-  "versionName": "3.1.129",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk",
+  "versionCode": 246,
+  "versionName": "3.1.130",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.129/xiaoshiguang-v3.1.129-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk"
   ],
-  "sha256": "f6b75a4456a181a762fa55ac973f1ecfd6b282e1dffde2547c980ec88cf752be",
-  "changelog": "AI 智能整理曲库升级：新增按内容类别、按音频名称、双维整理三种方式，范围可选未分类/新增/全部；建议清单支持分组展开、逐首勾选与全选，可在按名称专辑/按内容类别两种视角间切换，单曲可微调类别与专辑后批量应用。"
+  "sha256": "47cabec9295ea855da953ad9fcc38e3180a5b34975208775afb634d73151d937",
+  "changelog": "音频库支持专辑封面管理：无封面的专辑卡可点「搜封面」联网挑选，或从本地相册选择图片，一键写入整张专辑并可恢复默认植物色封面；导入音频时默认自动为缺少封面的专辑搜配图片（可在导入页关闭）；曲库页改为紧凑的「导入 / AI 整理」操作条与待整理提示，专辑封面换成植物色编辑风排版；首页书桌新增可横向滑动的书籍胶囊切换条与「全部 N 本」入口。"
 }
