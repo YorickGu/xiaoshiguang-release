@@ -1,11 +1,11 @@
 {
-  "versionCode": 241,
-  "versionName": "3.1.125",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk",
+  "versionCode": 242,
+  "versionName": "3.1.126",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.125/xiaoshiguang-v3.1.125-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.126/xiaoshiguang-v3.1.126-release.apk"
   ],
-  "sha256": "b24a0c22091a74e037be04cd063dcc3cb8bfdf85043f02abb6c523a81fb996df",
-  "changelog": "家庭页升级为「家庭档案与账本」：新增家庭证件保险箱，账本支持多账本、预算与分类筛选；书架新增网格/列表切换、按书名排序、书籍详情与批量选择；音频曲库新增曲库专辑视图与 AI 曲库助手，支持一键导入并按名称或文件夹分组；首页「今晚共读」卡重做，读书打卡与专注计时更顺手；AI 输入区新增相机取景拍摄与相册选择；设置页展示家庭云同步与账号状态。"
+  "sha256": "44d448e3f8c1cd8bf145f42dfa499d77c50e8c0026fc8b79c35b500dfcb2a898",
+  "changelog": "音频曲库升级 DeepSeek AI 曲库助手：按语义自动识别并归入专辑，分类预览支持引擎标识、待归类筛选与手动微调；曲库新增按场景分类筛选；阅读时间页重做为月度阅读总览卡、补记入口与阅读记录卡片；家庭档案新增事项/生日/资料到期提醒；共读计时与家庭页视觉统一。"
 }
