@@ -1,11 +1,11 @@
 {
-  "versionCode": 246,
-  "versionName": "3.1.130",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk",
+  "versionCode": 247,
+  "versionName": "3.1.131",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.130/xiaoshiguang-v3.1.130-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk"
   ],
-  "sha256": "47cabec9295ea855da953ad9fcc38e3180a5b34975208775afb634d73151d937",
-  "changelog": "音频库支持专辑封面管理：无封面的专辑卡可点「搜封面」联网挑选，或从本地相册选择图片，一键写入整张专辑并可恢复默认植物色封面；导入音频时默认自动为缺少封面的专辑搜配图片（可在导入页关闭）；曲库页改为紧凑的「导入 / AI 整理」操作条与待整理提示，专辑封面换成植物色编辑风排版；首页书桌新增可横向滑动的书籍胶囊切换条与「全部 N 本」入口。"
+  "sha256": "1585ce91bde0fe1afb253e9904e2de6ea22be5baefb0b4475c24fde36ad41b08",
+  "changelog": "封面搜图升级为免 Key 多引擎：新增「智能聚合 / 有声原版 / 中文图库 / 全网必应」图源切换与「换一批」翻页，命中不足时自动按 iTunes、百度、必应依次回退；AI 设置改为卡片式「模型与语音配置」，搜索引擎可直接点选、API Key 状态一目了然；首页「切换当前绘本」支持在全部绘本中按书名、作者或分类搜索；「家庭设置」更名为「家庭空间与成员」。"
 }
