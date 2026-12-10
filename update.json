@@ -1,11 +1,11 @@
 {
-  "versionCode": 249,
-  "versionName": "3.1.133",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk",
+  "versionCode": 250,
+  "versionName": "3.1.134",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk"
   ],
-  "sha256": "437cb9a0b786f37b280400cce17f8069c82ad85fb7e57cb6a9577c99eef59a58",
-  "changelog": "设置中心重构为「个人身份摘要卡 + 共读与日常 / AI 与内容连接 / 外观与显示 / 数据与关于」分组导航，原臃肿的 AI 设置拆分为「拾光 AI 偏好」「MCP 与 Skill 扩展」「模型、搜索与语音」三页，新增工具审批入口；阅读目标与提醒、账号与安全改为暖纸卡片布局，首页入口展示实时摘要。家庭全链路视觉重塑：我与家庭改为柔光家庭封面卡、呼吸感成员卡片、生日倒计时台历与 2×2 家庭百宝箱；家庭成员档案升级为人物卡；家庭待办新增完成度摘要与「今天 / 即将到来 / 已完成」分组；家庭账本改为柔金总览卡、分类占比条与按日期分组账单；资料与证件新增临期提醒横幅与分类色条证件夹；成长片段升级为拍立得相框与衬线童言引用手账。"
+  "sha256": "2943b7030e6abad6e70b1ff60b6dfe79301a061536d675c62f9e2abbe3c26a67",
+  "changelog": "设置中心二轮打磨：全站统一 18dp 内边距与 22dp 分组间距，列表标题升为 MaterialField 字号；字号选择器改为 Aa 预览卡，设置首页、阅读目标、数据、账号、家庭与拾光 AI 偏好页的留白和层级同步收敛。阅读目标新增 19:30–21:30 五个常用提醒时间一键切换，数据页资产概览卡补柔光投影；「邀请家人加入」升级为柔光渐变 + 虚线松烟绿邀请码卡，家庭成员页使用同款卡片并支持直接复制邀请码；账号安全改为「账号恢复密钥 / 云端同步状态」状态行，未登录时不再横跳数据页。信息架构去重：AI 设置移除与「MCP 与 Skill 扩展」重复的工具分组，家庭页撤掉与设置中心重复的空间设置入口改为一行提示。修复页面栈 A→B→A 循环压栈，返回键与重复打开同一页面不再叠加层级。"
 }
