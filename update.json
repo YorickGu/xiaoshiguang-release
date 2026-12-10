@@ -1,11 +1,11 @@
 {
-  "versionCode": 247,
-  "versionName": "3.1.131",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk",
+  "versionCode": 248,
+  "versionName": "3.1.132",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.131/xiaoshiguang-v3.1.131-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk"
   ],
-  "sha256": "1585ce91bde0fe1afb253e9904e2de6ea22be5baefb0b4475c24fde36ad41b08",
-  "changelog": "封面搜图升级为免 Key 多引擎：新增「智能聚合 / 有声原版 / 中文图库 / 全网必应」图源切换与「换一批」翻页，命中不足时自动按 iTunes、百度、必应依次回退；AI 设置改为卡片式「模型与语音配置」，搜索引擎可直接点选、API Key 状态一目了然；首页「切换当前绘本」支持在全部绘本中按书名、作者或分类搜索；「家庭设置」更名为「家庭空间与成员」。"
+  "sha256": "c91a8df235cd0521ab774d8a5a58742005a7a2d86333c34a8ae83115fdca91ee",
+  "changelog": "绘本馆改为 iOS 风格大标题、内嵌搜索与三栏分段筛选，新增 Apple Books 式精装书脊列表/书架双视图；音频库升级为曲库文件夹与专辑详情两层结构，播放选项按「播放控制 / 曲目操作」分组，当前播放队列改为宽松卡片；拍照识别支持内嵌实时取景、四角取景框、补光灯与相册切换；家庭空间在云端成员加载完成前展示缓存成员。"
 }
