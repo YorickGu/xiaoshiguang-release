@@ -1,11 +1,11 @@
 {
-  "versionCode": 250,
-  "versionName": "3.1.134",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk",
+  "versionCode": 251,
+  "versionName": "3.1.135",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.135/xiaoshiguang-v3.1.135-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.134/xiaoshiguang-v3.1.134-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.135/xiaoshiguang-v3.1.135-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.135/xiaoshiguang-v3.1.135-release.apk"
   ],
-  "sha256": "2943b7030e6abad6e70b1ff60b6dfe79301a061536d675c62f9e2abbe3c26a67",
-  "changelog": "设置中心二轮打磨：全站统一 18dp 内边距与 22dp 分组间距，列表标题升为 MaterialField 字号；字号选择器改为 Aa 预览卡，设置首页、阅读目标、数据、账号、家庭与拾光 AI 偏好页的留白和层级同步收敛。阅读目标新增 19:30–21:30 五个常用提醒时间一键切换，数据页资产概览卡补柔光投影；「邀请家人加入」升级为柔光渐变 + 虚线松烟绿邀请码卡，家庭成员页使用同款卡片并支持直接复制邀请码；账号安全改为「账号恢复密钥 / 云端同步状态」状态行，未登录时不再横跳数据页。信息架构去重：AI 设置移除与「MCP 与 Skill 扩展」重复的工具分组，家庭页撤掉与设置中心重复的空间设置入口改为一行提示。修复页面栈 A→B→A 循环压栈，返回键与重复打开同一页面不再叠加层级。"
+  "sha256": "05858bdb31a9e1b7d74e1aed7831b56c91abec386d66019899d0eccd4a135718",
+  "changelog": "设置中心第三轮收口：四个入口统一为「账号与安全」「家庭与共享」「扩展与权限」「数据与同步」。「扩展与权限」重做为 MCP / Skill / 权限三段式单页，顶部等宽 Tab 分段条与摘要条（已启用数量、可调用工具数），Skill 支持全部 / 内置 / 自定义筛选，MCP 服务与 Skill 的详情、新增全部改为单层 Sheet，不再跳旧版三 Tab 大壳；权限页改为「谨慎确认 / 智能均衡 / 高效省心」三选一安全确认模式卡。「账号与安全」改为单层直达：身份摘要卡 + 修改密码、账号恢复密钥、注销，去掉套娃中间页。「家庭与共享」改为单层：多家庭切换胶囊、家庭空间卡、成员权限管理处（管理员标记与移除）、全应用唯一的 6 位邀请码卡、家庭共享云库与解散 / 退出；家庭成员页撤掉重复的邀请 Bottom Sheet，改为「共享管理」直达。「数据与同步」新增个人云端同步（立即同步 + 书籍 / 打卡 / 成长 / 图片计数明细 Sheet）、家庭共享同步与找回云端历史入口。"
 }
