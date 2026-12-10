@@ -1,11 +1,11 @@
 {
-  "versionCode": 248,
-  "versionName": "3.1.132",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk",
+  "versionCode": 249,
+  "versionName": "3.1.133",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.132/xiaoshiguang-v3.1.132-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.133/xiaoshiguang-v3.1.133-release.apk"
   ],
-  "sha256": "c91a8df235cd0521ab774d8a5a58742005a7a2d86333c34a8ae83115fdca91ee",
-  "changelog": "绘本馆改为 iOS 风格大标题、内嵌搜索与三栏分段筛选，新增 Apple Books 式精装书脊列表/书架双视图；音频库升级为曲库文件夹与专辑详情两层结构，播放选项按「播放控制 / 曲目操作」分组，当前播放队列改为宽松卡片；拍照识别支持内嵌实时取景、四角取景框、补光灯与相册切换；家庭空间在云端成员加载完成前展示缓存成员。"
+  "sha256": "437cb9a0b786f37b280400cce17f8069c82ad85fb7e57cb6a9577c99eef59a58",
+  "changelog": "设置中心重构为「个人身份摘要卡 + 共读与日常 / AI 与内容连接 / 外观与显示 / 数据与关于」分组导航，原臃肿的 AI 设置拆分为「拾光 AI 偏好」「MCP 与 Skill 扩展」「模型、搜索与语音」三页，新增工具审批入口；阅读目标与提醒、账号与安全改为暖纸卡片布局，首页入口展示实时摘要。家庭全链路视觉重塑：我与家庭改为柔光家庭封面卡、呼吸感成员卡片、生日倒计时台历与 2×2 家庭百宝箱；家庭成员档案升级为人物卡；家庭待办新增完成度摘要与「今天 / 即将到来 / 已完成」分组；家庭账本改为柔金总览卡、分类占比条与按日期分组账单；资料与证件新增临期提醒横幅与分类色条证件夹；成长片段升级为拍立得相框与衬线童言引用手账。"
 }
