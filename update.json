@@ -1,11 +1,11 @@
 {
-  "versionCode": 252,
-  "versionName": "3.1.136",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.136/xiaoshiguang-v3.1.136-release.apk",
+  "versionCode": 253,
+  "versionName": "3.1.137",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.137/xiaoshiguang-v3.1.137-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.136/xiaoshiguang-v3.1.136-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.136/xiaoshiguang-v3.1.136-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.137/xiaoshiguang-v3.1.137-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.137/xiaoshiguang-v3.1.137-release.apk"
   ],
-  "sha256": "859371902115b959e80c3007653bbc206f0e14be039a150a89a27b3b97bebbfb",
-  "changelog": "设置中心 V7 收口：账号与安全改为暖纸身份头卡，改名、登录、修改密码、恢复密钥、退出与注销都在同一页单层完成；家庭与云同步新增家庭空间 / 共享云库 / 同步与备份三 Tab 工作台——多家庭切换胶囊、成员管理员标记与移除、全应用唯一 6 位邀请码、云库搜索与「仅已离线」筛选及上传，个人云端同步支持计数明细、仅 Wi-Fi 同步大图与音频、找回云端历史；同步与备份补齐整库加密 .zip 导出、本地备份恢复与诊断日志导出。AI 设置重做为「推理模型 / 联网搜索 / 语音识别」三段式单页；检查更新页改为版本状态卡、下载进度与更新说明折叠；导航标题、隐私说明与旧版套娃入口统一清理。"
+  "sha256": "2d392d2f6b9480dcda21e1fb1d643d3ec11a75983311ed3682328ee92772174b",
+  "changelog": "拾光 AI 设置新增「回复语气风格」（温柔简短 / 详细建议），语气偏好注入每轮对话，并在新回复完成后按「回答语音朗读」开关自动朗读；首页小红书模式新增「搜索直出图文」开关，关闭时改为 AI 整理实用攻略建议。V7 设置中心、账号与安全、家庭与共享、平台授权、阅读时长与检查更新页统一排版：副标题最多两行、状态胶囊与操作按钮不折行、分组与选项间距加大，月份与成员选择改为独立间距。"
 }
