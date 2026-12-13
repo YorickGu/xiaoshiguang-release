@@ -1,11 +1,11 @@
 {
-  "versionCode": 254,
-  "versionName": "3.1.138",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.138/xiaoshiguang-v3.1.138-release.apk",
+  "versionCode": 255,
+  "versionName": "3.1.139",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.138/xiaoshiguang-v3.1.138-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.138/xiaoshiguang-v3.1.138-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk"
   ],
-  "sha256": "c08e342fa6ca50e41e26a5e19565467954ca61217a37f5adb2464e1c67f91481",
-  "changelog": "AI 扩展的 MCP 服务改为单层弹窗管理：新增「精选广场 / 粘贴配置 / 手动配置」三段式添加，支持粘贴 MCP JSON、服务详情链接或百炼服务 ID 自动解析并校验工具列表；已有服务点开即可测试连接、勾选工具与移除，保存后自动回到列表。扩展页读取失败时新增提示与一键重试，助理设置中的 MCP 入口直达扩展页。"
+  "sha256": "c7e7479f76011717be970146297b375c94a7809499b2bec73e1150941f4d59bf",
+  "changelog": "首页改版为「一屏三件事」：今天读主卡改为插画+立体封面，本周共读进度收进主卡底栏（分钟数与 7 天圆点），读书打卡与专注计时并排、计时中直接显示实时时钟；顶栏问候按时段变化，左侧菜单在有未完成待办时显示红点，对话记录入口归位「和拾光说」页。「今晚听」与「待办」统一为衬线分组标题+浅色标准卡，待办默认两条、可原地展开至四条。AI 输入栏发送键常驻、语音键收敛为次要按钮。AI 扩展的 MCP 服务改为单层弹窗管理：精选广场/粘贴配置/手动配置三段式添加，支持粘贴 MCP JSON、服务详情链接或百炼服务 ID 自动解析，已有服务可测试连接、勾选工具与移除。"
 }
