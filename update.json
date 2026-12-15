@@ -1,11 +1,11 @@
 {
-  "versionCode": 256,
-  "versionName": "3.1.140",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk",
+  "versionCode": 257,
+  "versionName": "3.1.141",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk"
   ],
-  "sha256": "7dbf20f2aa0c72b4216b3c0f7b89d0fc2cdb0d9ff684c4fac7ad6c1ff6c1a5f0",
-  "changelog": "修复家庭云同步改名后名称恢复的问题，管理员保存后，家人刷新即可看到新名称。优化中英文书名与 ISBN 封面搜索，补查网页书目，支持换词和单独重试。重新设计网络封面和 AI 任务详情，选图预览更直观，当前进度和最近完成的操作一目了然。"
+  "sha256": "3013d371929f4280686b94e99b65a536d5dc793b6222469d5b47b25f2b952850",
+  "changelog": "首页右上角新增 AI 对话记录入口。点按回转时钟图标，即可搜索历史对话，选择一条继续聊。返回首页时，未发送的草稿会保留。"
 }
