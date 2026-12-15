@@ -1,11 +1,11 @@
 {
-  "versionCode": 258,
-  "versionName": "3.1.142",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk",
+  "versionCode": 259,
+  "versionName": "3.1.143",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk"
   ],
-  "sha256": "e45b33e1912a2ffa7e21de4a4b8e8ee9c574f5f52ba6a578f1a9638917daac44",
-  "changelog": "绘本书架、绘本详情与编辑页焕新：书架默认三列封面，可切换列表，支持搜索、排序与已共读/未共读筛选；点封面或首页在读封面统一进入绘本详情，右上角直接编辑；单本共读统计、近 7 天趋势、阅读日历与共读足迹一目了然。"
+  "sha256": "34356f493f728da94fc8ee2bca3047d27fa88a90e1317a26e2e5c744a427adb9",
+  "changelog": "重绘成长片段、待办事项与记账页面，优化个人云库与家庭共享设置体验。"
 }
