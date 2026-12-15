@@ -1,11 +1,11 @@
 {
-  "versionCode": 255,
-  "versionName": "3.1.139",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk",
+  "versionCode": 256,
+  "versionName": "3.1.140",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.139/xiaoshiguang-v3.1.139-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.140/xiaoshiguang-v3.1.140-release.apk"
   ],
-  "sha256": "c7e7479f76011717be970146297b375c94a7809499b2bec73e1150941f4d59bf",
-  "changelog": "首页改版为「一屏三件事」：今天读主卡改为插画+立体封面，本周共读进度收进主卡底栏（分钟数与 7 天圆点），读书打卡与专注计时并排、计时中直接显示实时时钟；顶栏问候按时段变化，左侧菜单在有未完成待办时显示红点，对话记录入口归位「和拾光说」页。「今晚听」与「待办」统一为衬线分组标题+浅色标准卡，待办默认两条、可原地展开至四条。AI 输入栏发送键常驻、语音键收敛为次要按钮。AI 扩展的 MCP 服务改为单层弹窗管理：精选广场/粘贴配置/手动配置三段式添加，支持粘贴 MCP JSON、服务详情链接或百炼服务 ID 自动解析，已有服务可测试连接、勾选工具与移除。"
+  "sha256": "7dbf20f2aa0c72b4216b3c0f7b89d0fc2cdb0d9ff684c4fac7ad6c1ff6c1a5f0",
+  "changelog": "修复家庭云同步改名后名称恢复的问题，管理员保存后，家人刷新即可看到新名称。优化中英文书名与 ISBN 封面搜索，补查网页书目，支持换词和单独重试。重新设计网络封面和 AI 任务详情，选图预览更直观，当前进度和最近完成的操作一目了然。"
 }
