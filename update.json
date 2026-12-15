@@ -1,11 +1,11 @@
 {
-  "versionCode": 257,
-  "versionName": "3.1.141",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk",
+  "versionCode": 258,
+  "versionName": "3.1.142",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.141/xiaoshiguang-v3.1.141-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.142/xiaoshiguang-v3.1.142-release.apk"
   ],
-  "sha256": "3013d371929f4280686b94e99b65a536d5dc793b6222469d5b47b25f2b952850",
-  "changelog": "首页右上角新增 AI 对话记录入口。点按回转时钟图标，即可搜索历史对话，选择一条继续聊。返回首页时，未发送的草稿会保留。"
+  "sha256": "e45b33e1912a2ffa7e21de4a4b8e8ee9c574f5f52ba6a578f1a9638917daac44",
+  "changelog": "绘本书架、绘本详情与编辑页焕新：书架默认三列封面，可切换列表，支持搜索、排序与已共读/未共读筛选；点封面或首页在读封面统一进入绘本详情，右上角直接编辑；单本共读统计、近 7 天趋势、阅读日历与共读足迹一目了然。"
 }
