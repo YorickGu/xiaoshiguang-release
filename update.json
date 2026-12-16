@@ -1,11 +1,11 @@
 {
-  "versionCode": 259,
-  "versionName": "3.1.143",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk",
+  "versionCode": 260,
+  "versionName": "3.1.144",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.143/xiaoshiguang-v3.1.143-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk"
   ],
-  "sha256": "34356f493f728da94fc8ee2bca3047d27fa88a90e1317a26e2e5c744a427adb9",
-  "changelog": "重绘成长片段、待办事项与记账页面，优化个人云库与家庭共享设置体验。"
+  "sha256": "d0c8a641dd81d60495ab316c6778e96dd75a16ccc95006065fe958eb184b4b9d",
+  "changelog": "新增全新个人主页：可编辑头像与个人资料、查看家人档案与本周共读；个人云库与家庭云库独立管理，支持同步备份与共享；成长片段支持最多 9 张照片，新增剪贴板文章与视频链接导入，侧栏常用功能可编辑。"
 }
