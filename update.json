@@ -1,11 +1,11 @@
 {
-  "versionCode": 260,
-  "versionName": "3.1.144",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk",
+  "versionCode": 261,
+  "versionName": "3.1.145",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.144/xiaoshiguang-v3.1.144-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk"
   ],
-  "sha256": "d0c8a641dd81d60495ab316c6778e96dd75a16ccc95006065fe958eb184b4b9d",
-  "changelog": "新增全新个人主页：可编辑头像与个人资料、查看家人档案与本周共读；个人云库与家庭云库独立管理，支持同步备份与共享；成长片段支持最多 9 张照片，新增剪贴板文章与视频链接导入，侧栏常用功能可编辑。"
+  "sha256": "bbe0c2b5931a84635d4c90b5cc10e59b9c52a1f921806c238fec8d876a7ce15a",
+  "changelog": "精简检查更新页，版本状态只显示一次。修复登录失效后个人云库显示为空的问题，活跃设备会自动续期，最长 90 天需重新登录。已过期的用户请用原账号登录，等待资料同步。修复部分 B 站短链接无法播放、视频白屏及分集跳转问题。"
 }
