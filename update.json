@@ -1,11 +1,11 @@
 {
-  "versionCode": 261,
-  "versionName": "3.1.145",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk",
+  "versionCode": 262,
+  "versionName": "3.1.146",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.146/xiaoshiguang-v3.1.146-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.145/xiaoshiguang-v3.1.145-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.146/xiaoshiguang-v3.1.146-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.146/xiaoshiguang-v3.1.146-release.apk"
   ],
-  "sha256": "bbe0c2b5931a84635d4c90b5cc10e59b9c52a1f921806c238fec8d876a7ce15a",
-  "changelog": "精简检查更新页，版本状态只显示一次。修复登录失效后个人云库显示为空的问题，活跃设备会自动续期，最长 90 天需重新登录。已过期的用户请用原账号登录，等待资料同步。修复部分 B 站短链接无法播放、视频白屏及分集跳转问题。"
+  "sha256": "2b205b0afdc9b22e15c5ed39883265f77336dfabb8378062cfdc2d2066fcd9be",
+  "changelog": "优化首页与 AI 对话切换，返回首页不再打断进行中的对话并修复计时返回跳页；新增全局悬浮提示，首页打卡与完成待办均支持一键撤销，支持左边缘右滑打开侧栏。升级首页打卡弹窗支持搜书、自定义时长与选日期，本周共读进度可点击直达记录页，共读记录补齐统计、报告与成就入口，书架支持按书单、分类与借阅状态筛选。统一全站暖纸视觉规范、修复深色模式细节与触控热区，补齐睡前定时回显、首页播放条与灵动岛协同、交互触感反馈及全新暖纸首次引导页。"
 }
