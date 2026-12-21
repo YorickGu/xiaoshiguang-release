@@ -1,11 +1,11 @@
 {
-  "versionCode": 263,
-  "versionName": "3.1.147",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.147/xiaoshiguang-v3.1.147-release.apk",
+  "versionCode": 264,
+  "versionName": "3.1.148",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.148/xiaoshiguang-v3.1.148-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.147/xiaoshiguang-v3.1.147-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.147/xiaoshiguang-v3.1.147-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.148/xiaoshiguang-v3.1.148-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.148/xiaoshiguang-v3.1.148-release.apk"
   ],
-  "sha256": "ce33f0f345ebfb4c996b3626ae95890b6b4791fd21fee063ba4c88690669ed0d",
-  "changelog": "修复 AI 图文整理频繁触发完整性检查失败的问题：移除无原图时的强制内联 SVG 限制，增强思考标签、代码围栏、JSON 换行与纯 HTML/Markdown 输出的容错解析，并保留原文中的合法网络配图与本地原图排布。全新重构绘本书架排序与管理面板，新增藏书统计概览、封面/列表分段视图切换、带说明与单选指示的排序卡片组以及批量选择、筛选和添书快捷入口。"
+  "sha256": "89533116ddbb9d14ecb8c6bf50b3c81f45cf1c16f1ed95f2fe1b4c19128f79f2",
+  "changelog": "全面优化音频 AI 整理并新增手动分类能力：AI 整理支持分批前按目录/系列聚簇、复用曲库已有专辑名、跨批名称合并、截断自动二分重试、透传真实错误与实时批次进度/取消；修复仅分类误覆盖专辑、预览微调丢状态与本地回退误归睡前故事等问题，并将自动搜配封面改为后台异步并发执行且支持一键撤销。新增待分类批量手动分类、单曲/专辑手动归类与自定义类别/专辑名、恢复原始文件名及内置 AI 助手分类工具。"
 }
