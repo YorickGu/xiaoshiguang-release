@@ -1,11 +1,11 @@
 {
-  "versionCode": 266,
-  "versionName": "3.1.150",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk",
+  "versionCode": 267,
+  "versionName": "3.1.151",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk"
   ],
-  "sha256": "0d62f4e4d370dba7f41140be77c1b7038a98f307ffaae6297396ad02a31bea32",
-  "changelog": "优化音频手动分类与音频整理页面按钮尺寸和触控热区，提升点按体验"
+  "sha256": "dba70e85c8bda8b8a27c0dd2eb96f52dbafd1d7ec862bcd2136eed27787b2b93",
+  "changelog": "重构添加与编辑资料证件及成员页面为 V7 暖纸风格；升级记录、资料与成员详情页并增加删除/归档二次确认与资料一键复制；补齐重要日期页撕页台历与新增入口；修复待办提醒开关文案、账号安全弹窗反馈、账目编辑无效选项及书籍编辑直选交互。"
 }
