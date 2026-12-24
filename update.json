@@ -1,11 +1,11 @@
 {
-  "versionCode": 267,
-  "versionName": "3.1.151",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk",
+  "versionCode": 268,
+  "versionName": "3.1.152",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.151/xiaoshiguang-v3.1.151-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk"
   ],
-  "sha256": "dba70e85c8bda8b8a27c0dd2eb96f52dbafd1d7ec862bcd2136eed27787b2b93",
-  "changelog": "重构添加与编辑资料证件及成员页面为 V7 暖纸风格；升级记录、资料与成员详情页并增加删除/归档二次确认与资料一键复制；补齐重要日期页撕页台历与新增入口；修复待办提醒开关文案、账号安全弹窗反馈、账目编辑无效选项及书籍编辑直选交互。"
+  "sha256": "59add37b0423ace8d5acdd65edb55284be32ffaf1d629c776d26166b994d69f1",
+  "changelog": "重构成长片段新增页、绘本新增及核对页、知识收藏主页与新增/导入页为 V7 暖纸与微光风格，新增实时预览头卡、分类快选与内容类型差异化卡片；重新设计「暖灯书页 · 拾光映月」自适应应用图标及单色主题图标。"
 }
