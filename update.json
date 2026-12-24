@@ -1,11 +1,11 @@
 {
-  "versionCode": 265,
-  "versionName": "3.1.149",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.149/xiaoshiguang-v3.1.149-release.apk",
+  "versionCode": 266,
+  "versionName": "3.1.150",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.149/xiaoshiguang-v3.1.149-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.149/xiaoshiguang-v3.1.149-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.150/xiaoshiguang-v3.1.150-release.apk"
   ],
-  "sha256": "8db0dcb10c1790b578d26798039b207f7b52b67399cf73b80998b43fbebdd298",
-  "changelog": "重设计音频库与音频文件夹 UI：夜幕黑胶电台主卡、双层纸夹专辑卡与排版封套、待整理双动作条、网格/列表与排序切换及出版级整合曲目清单；支持单曲收藏"
+  "sha256": "0d62f4e4d370dba7f41140be77c1b7038a98f307ffaae6297396ad02a31bea32",
+  "changelog": "优化音频手动分类与音频整理页面按钮尺寸和触控热区，提升点按体验"
 }
