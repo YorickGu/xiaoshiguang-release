@@ -1,11 +1,11 @@
 {
-  "versionCode": 268,
-  "versionName": "3.1.152",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk",
+  "versionCode": 269,
+  "versionName": "3.1.153",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.152/xiaoshiguang-v3.1.152-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk"
   ],
-  "sha256": "59add37b0423ace8d5acdd65edb55284be32ffaf1d629c776d26166b994d69f1",
-  "changelog": "重构成长片段新增页、绘本新增及核对页、知识收藏主页与新增/导入页为 V7 暖纸与微光风格，新增实时预览头卡、分类快选与内容类型差异化卡片；重新设计「暖灯书页 · 拾光映月」自适应应用图标及单色主题图标。"
+  "sha256": "289eb9b37ca21055d0d2ac74e1d41c6783e732ef45d3e74d097372ed3604fdb4",
+  "changelog": "优化首页与音频库播放及计时性能以消除每秒全页重组，支持跨午夜自动刷新、本周目标达标两态显示及待办空态快捷新建；首页新增书架/音频/成长/知识直达胶囊与专注计时一键启动，避让全面屏返回手势并补全思考深度入口；适配 Android 15/16 Edge-to-Edge，统一家庭页全局撤销提示与 V7 暖纸图表色板，清理约 9000 行旧版界面代码与冗余图标依赖。"
 }
