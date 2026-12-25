@@ -1,11 +1,11 @@
 {
-  "versionCode": 273,
-  "versionName": "3.1.157",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk",
+  "versionCode": 274,
+  "versionName": "3.1.158",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk"
   ],
-  "sha256": "397c080fd0cac895cf9027ea516da149f41d37d5a08afad6ea354453c4eaec61",
-  "changelog": "1. 成长片段详情页苹果质感重构，支持多图画廊、无图手账卡与复制分享；2. 首页 AI 输入框改为常驻+号附件入口，文件/相册/拍照识别清晰分流；3. 知识收藏与详情页重构，新增卡片/列表视图切换、长按快捷操作与嵌入式搜索；4. 全屏看图支持双指缩放、下拉关闭与保存原图，成长手账支持多图上传与设封面，升级待办按期分组与长列表性能、阅读页 V7 视觉统一及共读计时/全局触感体验。"
+  "sha256": "8d2b95cbae445fcaada94a3a82f03c70f80daa5ca4cf05183d6271519e8539b9",
+  "changelog": "1. 重构知识收藏图文预览与 AI 图文整理界面，弹窗新增固定底栏一键「应用并保存」与「整理稿 / 原文对照」切换，无需滑到底部即可保存；2. 升级图文卡片、图片轮播、内嵌图注与富文本暖纸排版质感，消除白卡底色色差，并将保存错误提示吸底展示；3. 优化 AI 图文整理提示词（复用内置排版样式、去社交噪声、读图融合与单引号防转义），升级流式生成与多图自适应压缩，修复偶发超时、解析与保存失败问题。"
 }
