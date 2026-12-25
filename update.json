@@ -1,11 +1,11 @@
 {
-  "versionCode": 272,
-  "versionName": "3.1.156",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk",
+  "versionCode": 273,
+  "versionName": "3.1.157",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.157/xiaoshiguang-v3.1.157-release.apk"
   ],
-  "sha256": "476e93be180aaa4728414dc9eecdd567fdf286c87b0d0fa68bfd9e9adfbc8461",
-  "changelog": "升级联网搜索与全项目交互体验：免 Key 搜索扩展至 8 引擎（新增百度、搜狗、维基百科，补齐 Bing 原生时间筛选与国内回退，加入失败冷却熔断并支持自定义私有 SearXNG 地址），联网搜索设置页新增博查与百炼等 MCP 搜索入口；补齐全局搜索与首页输入法回车搜索/发送、侧边栏左边缘实时跟手滑出、首页模式菜单返回键拦截与动效、云库 44dp 清空热区及高频操作轻触感；优化深色模式下平台品牌色/提示条描边/封面占位与云端 Web 暗色主题，并隔离 AI 对话态重组范围提升流畅度。"
+  "sha256": "397c080fd0cac895cf9027ea516da149f41d37d5a08afad6ea354453c4eaec61",
+  "changelog": "1. 成长片段详情页苹果质感重构，支持多图画廊、无图手账卡与复制分享；2. 首页 AI 输入框改为常驻+号附件入口，文件/相册/拍照识别清晰分流；3. 知识收藏与详情页重构，新增卡片/列表视图切换、长按快捷操作与嵌入式搜索；4. 全屏看图支持双指缩放、下拉关闭与保存原图，成长手账支持多图上传与设封面，升级待办按期分组与长列表性能、阅读页 V7 视觉统一及共读计时/全局触感体验。"
 }
