@@ -1,11 +1,11 @@
 {
-  "versionCode": 274,
-  "versionName": "3.1.158",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk",
+  "versionCode": 275,
+  "versionName": "3.1.159",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.159/xiaoshiguang-v3.1.159-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.158/xiaoshiguang-v3.1.158-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.159/xiaoshiguang-v3.1.159-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.159/xiaoshiguang-v3.1.159-release.apk"
   ],
-  "sha256": "8d2b95cbae445fcaada94a3a82f03c70f80daa5ca4cf05183d6271519e8539b9",
-  "changelog": "1. 重构知识收藏图文预览与 AI 图文整理界面，弹窗新增固定底栏一键「应用并保存」与「整理稿 / 原文对照」切换，无需滑到底部即可保存；2. 升级图文卡片、图片轮播、内嵌图注与富文本暖纸排版质感，消除白卡底色色差，并将保存错误提示吸底展示；3. 优化 AI 图文整理提示词（复用内置排版样式、去社交噪声、读图融合与单引号防转义），升级流式生成与多图自适应压缩，修复偶发超时、解析与保存失败问题。"
+  "sha256": "91c5b1d7a0ff22540dd07eeca070933bcad0f6f36aaa9b9e93d1aa1d0538473a",
+  "changelog": "优化封面搜图：图书与音频搜图支持 AI 自动纠偏书名/专辑名（已配 DeepSeek Key 默认开启，可关闭）；图书封面新增百度/搜狗/360图片、Apple Books 及 DeepSeek 搜索源，并补齐必应国内域兜底与防盗链下载；音频搜图新增搜狗/360图片与 DeepSeek 搜图源。"
 }
