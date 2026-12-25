@@ -1,11 +1,11 @@
 {
-  "versionCode": 270,
-  "versionName": "3.1.154",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk",
+  "versionCode": 271,
+  "versionName": "3.1.155",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk"
   ],
-  "sha256": "7d90afe41af5eeca44a452db9333df9c33e44ba3a9a261340d2a2fc2a4dc796a",
-  "changelog": "优化交互与渲染性能：底部弹窗支持滑入动效与跟手下拉关闭，侧栏支持左滑关闭并与首页快捷栏联动，音频进度条支持拖动预览与防抖，首页选书按最近共读智能排序，修复成就与折叠项深色适配，消除静默动画耗电并优化列表与日历流畅度。"
+  "sha256": "e14b361b735e705291378d0eeed965cfb2339dc6cb6a80e17a37b774f4a57fd9",
+  "changelog": "优化音频播放页与全项目交互体验：音频播放页新增日间暖纸与深夜月光双主题及顶栏一键切换，修复浅色模式系统栏白边与弹窗配色割裂，主界面新增±15秒快退快进、循环播放模式、取消收藏、下拉收起、封面跟手滑切与固定底栏懒加载队列；专注计时新增放弃计时与行内笔记，全局提示条避让播放器并支持滑动关闭，优化侧栏快捷切换主题与手势流畅度、未配 Key 发送引导、提醒时间自动定位及统计年历绘制性能。"
 }
