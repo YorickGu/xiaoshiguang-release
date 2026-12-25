@@ -1,11 +1,11 @@
 {
-  "versionCode": 269,
-  "versionName": "3.1.153",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk",
+  "versionCode": 270,
+  "versionName": "3.1.154",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.153/xiaoshiguang-v3.1.153-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.154/xiaoshiguang-v3.1.154-release.apk"
   ],
-  "sha256": "289eb9b37ca21055d0d2ac74e1d41c6783e732ef45d3e74d097372ed3604fdb4",
-  "changelog": "优化首页与音频库播放及计时性能以消除每秒全页重组，支持跨午夜自动刷新、本周目标达标两态显示及待办空态快捷新建；首页新增书架/音频/成长/知识直达胶囊与专注计时一键启动，避让全面屏返回手势并补全思考深度入口；适配 Android 15/16 Edge-to-Edge，统一家庭页全局撤销提示与 V7 暖纸图表色板，清理约 9000 行旧版界面代码与冗余图标依赖。"
+  "sha256": "7d90afe41af5eeca44a452db9333df9c33e44ba3a9a261340d2a2fc2a4dc796a",
+  "changelog": "优化交互与渲染性能：底部弹窗支持滑入动效与跟手下拉关闭，侧栏支持左滑关闭并与首页快捷栏联动，音频进度条支持拖动预览与防抖，首页选书按最近共读智能排序，修复成就与折叠项深色适配，消除静默动画耗电并优化列表与日历流畅度。"
 }
