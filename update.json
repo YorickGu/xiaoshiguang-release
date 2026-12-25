@@ -1,11 +1,11 @@
 {
-  "versionCode": 271,
-  "versionName": "3.1.155",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk",
+  "versionCode": 272,
+  "versionName": "3.1.156",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.155/xiaoshiguang-v3.1.155-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.156/xiaoshiguang-v3.1.156-release.apk"
   ],
-  "sha256": "e14b361b735e705291378d0eeed965cfb2339dc6cb6a80e17a37b774f4a57fd9",
-  "changelog": "优化音频播放页与全项目交互体验：音频播放页新增日间暖纸与深夜月光双主题及顶栏一键切换，修复浅色模式系统栏白边与弹窗配色割裂，主界面新增±15秒快退快进、循环播放模式、取消收藏、下拉收起、封面跟手滑切与固定底栏懒加载队列；专注计时新增放弃计时与行内笔记，全局提示条避让播放器并支持滑动关闭，优化侧栏快捷切换主题与手势流畅度、未配 Key 发送引导、提醒时间自动定位及统计年历绘制性能。"
+  "sha256": "476e93be180aaa4728414dc9eecdd567fdf286c87b0d0fa68bfd9e9adfbc8461",
+  "changelog": "升级联网搜索与全项目交互体验：免 Key 搜索扩展至 8 引擎（新增百度、搜狗、维基百科，补齐 Bing 原生时间筛选与国内回退，加入失败冷却熔断并支持自定义私有 SearXNG 地址），联网搜索设置页新增博查与百炼等 MCP 搜索入口；补齐全局搜索与首页输入法回车搜索/发送、侧边栏左边缘实时跟手滑出、首页模式菜单返回键拦截与动效、云库 44dp 清空热区及高频操作轻触感；优化深色模式下平台品牌色/提示条描边/封面占位与云端 Web 暗色主题，并隔离 AI 对话态重组范围提升流畅度。"
 }
