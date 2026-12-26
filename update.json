@@ -1,11 +1,11 @@
 {
-  "versionCode": 277,
-  "versionName": "3.1.161",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk",
+  "versionCode": 278,
+  "versionName": "3.1.162",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk"
   ],
-  "sha256": "9006835fc720189f01ee45dce15ca6f53759d5f24116cfc97d6589ab24207bf5",
-  "changelog": "重构书籍详情页 UI 与交互：顶栏新增更多菜单支持快捷移除书籍，书目资料上移至封面下方支持渐进折叠与版权页展示，阅读统计、近 7 天/阅读日历与手账式共读足迹整合为统一板块。"
+  "sha256": "0820446fc5a954ec498aac1b08d31f82092b105be04d43ab299f4551c123757b",
+  "changelog": "书籍详情页去繁就简并优化展开动画；共读足迹按天累加时长并展示每次打卡时间；读书打卡、统计报告、语音、音频导入、家庭表单与 AI 次级页等全应用老页面统一升级 V7 暖纸视觉"
 }
