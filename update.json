@@ -1,11 +1,11 @@
 {
-  "versionCode": 276,
-  "versionName": "3.1.160",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.160/xiaoshiguang-v3.1.160-release.apk",
+  "versionCode": 277,
+  "versionName": "3.1.161",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.160/xiaoshiguang-v3.1.160-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.160/xiaoshiguang-v3.1.160-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.161/xiaoshiguang-v3.1.161-release.apk"
   ],
-  "sha256": "067282eead6aa4bf828bb66db8e0e0f0672b17a8d6a12683c0b8d77ef218b219",
-  "changelog": "优化书籍详情页与编辑页 UI 及交互体验：滚动联动顶栏与暖纸柔光封面舞台，趋势/日历分段切换与共读足迹时间轴卡片，编辑页一步换图、聚焦清空与智能折叠摘要。"
+  "sha256": "9006835fc720189f01ee45dce15ca6f53759d5f24116cfc97d6589ab24207bf5",
+  "changelog": "重构书籍详情页 UI 与交互：顶栏新增更多菜单支持快捷移除书籍，书目资料上移至封面下方支持渐进折叠与版权页展示，阅读统计、近 7 天/阅读日历与手账式共读足迹整合为统一板块。"
 }
