@@ -1,11 +1,11 @@
 {
-  "versionCode": 278,
-  "versionName": "3.1.162",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk",
+  "versionCode": 279,
+  "versionName": "3.1.163",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.162/xiaoshiguang-v3.1.162-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk"
   ],
-  "sha256": "0820446fc5a954ec498aac1b08d31f82092b105be04d43ab299f4551c123757b",
-  "changelog": "书籍详情页去繁就简并优化展开动画；共读足迹按天累加时长并展示每次打卡时间；读书打卡、统计报告、语音、音频导入、家庭表单与 AI 次级页等全应用老页面统一升级 V7 暖纸视觉"
+  "sha256": "67ef236cd03dd47a0291f703d0b79e3b790175616e8b25ad41ecb057289e8d75",
+  "changelog": "1. 家庭共读页升级 V7 暖纸体验，修复双标题与顶栏导航/边缘侧滑一致性；2. 清零旧云端/旧 MCP/知识直搜割裂页及全部残留原生弹窗与旧控件，重绘离线语音模型 UI；3. 首页新增与侧边栏同步的常用空间快捷胶囊条，清理 5 个废弃 UI 文件并升级风格门禁。"
 }
