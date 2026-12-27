@@ -1,11 +1,11 @@
 {
-  "versionCode": 279,
-  "versionName": "3.1.163",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk",
+  "versionCode": 280,
+  "versionName": "3.1.164",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.163/xiaoshiguang-v3.1.163-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk"
   ],
-  "sha256": "67ef236cd03dd47a0291f703d0b79e3b790175616e8b25ad41ecb057289e8d75",
-  "changelog": "1. 家庭共读页升级 V7 暖纸体验，修复双标题与顶栏导航/边缘侧滑一致性；2. 清零旧云端/旧 MCP/知识直搜割裂页及全部残留原生弹窗与旧控件，重绘离线语音模型 UI；3. 首页新增与侧边栏同步的常用空间快捷胶囊条，清理 5 个废弃 UI 文件并升级风格门禁。"
+  "sha256": "ff52cf59b4586834edf496195cd9221c8403397ddf6754dfc497e5ef980ea587",
+  "changelog": "首页去重并新增临期提醒与动态建议；书架支持全维度筛选与批量分类/加书单/改状态；专注计时支持睡前暗光、常亮、换书与附图；新增3款桌面微件、长按快捷方式与系统图片/账单截图分享；绘本音频双向关联与童锁/A-B复读/书签；新增月度年度成长纪念册(PDF/长图)、账本语音速记、儿童WHO生长曲线及云端Web工作台与长辈只读相册。"
 }
