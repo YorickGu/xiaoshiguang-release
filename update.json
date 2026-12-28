@@ -1,11 +1,11 @@
 {
-  "versionCode": 280,
-  "versionName": "3.1.164",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk",
+  "versionCode": 281,
+  "versionName": "3.1.165",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.164/xiaoshiguang-v3.1.164-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk"
   ],
-  "sha256": "ff52cf59b4586834edf496195cd9221c8403397ddf6754dfc497e5ef980ea587",
-  "changelog": "首页去重并新增临期提醒与动态建议；书架支持全维度筛选与批量分类/加书单/改状态；专注计时支持睡前暗光、常亮、换书与附图；新增3款桌面微件、长按快捷方式与系统图片/账单截图分享；绘本音频双向关联与童锁/A-B复读/书签；新增月度年度成长纪念册(PDF/长图)、账本语音速记、儿童WHO生长曲线及云端Web工作台与长辈只读相册。"
+  "sha256": "a1e2caeb7978da5020a51710ab23b9b261648d2da51f7a323df45d19eafb84f7",
+  "changelog": "1. 入口直达与窄屏优化：成长页与阅读统计页直达「成长纪念册」和「长辈看娃相册」；账本首屏直出语音速记、6个月收支趋势图与CSV导出。\n2. 本地全量备份：绘本音频关联、多孩健康档案与习惯星星银行纳入本地完整备份恢复。\n3. 闭环体验升级：听书关联绘本支持直达查看与打卡；App内管理长辈只读相册链接；健康档案支持多孩切换与生日引导；成长纪念册支持4图拼贴与App内长图预览保存；桌面小组件支持无开屏+15分快记、听书播停与首项待办勾完。\n4. 离线连扫与星星银行：新增零AI消耗「连扫 ISBN 条码」批量入库；新增「习惯与星星银行」多习惯打卡及绘本心愿兑换；升级阶梯长期阅读成就。"
 }
