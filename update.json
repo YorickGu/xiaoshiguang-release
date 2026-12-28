@@ -1,11 +1,11 @@
 {
-  "versionCode": 284,
-  "versionName": "3.1.168",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk",
+  "versionCode": 285,
+  "versionName": "3.1.169",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk"
   ],
-  "sha256": "f88e86c70ddc30c734bfed512a63d435ca443a99c853d67cb7fb8d1d55e03267",
-  "changelog": "网页和图片搜索可分别设置，默认各启用 20 个来源，支持直接搜图和从公开网页提取有出处的配图。优化绘本与音频封面检索。首页新增分时插画和打卡星光，长按 AI 输入框时波形跟随声音变化。"
+  "sha256": "8b2353209aa1dd1bad95fdf152c376c9791faa7e3cd549f44a4a157b8fa7b998",
+  "changelog": "搜书来源新增 20 个封面搜索引擎，支持全选、分项开关和失败后单独重试。手动查找与自动补封面共用选择，保留豆瓣等图书专用来源和书目版本核验。网页和图片搜索仍可分别设置。"
 }
