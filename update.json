@@ -1,11 +1,11 @@
 {
-  "versionCode": 283,
-  "versionName": "3.1.167",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk",
+  "versionCode": 284,
+  "versionName": "3.1.168",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.168/xiaoshiguang-v3.1.168-release.apk"
   ],
-  "sha256": "36cf79946196b4ab73e91607d3ae4e558b2c2ebe2beab36348872d6aaeac0f93",
-  "changelog": "首页 AI 输入框改为整行输入，思考深度、添加资料和语音操作放在下方。新增推荐绘本、记账、成长日记等快捷入口，点选后可以继续编辑。\n长按 AI 输入框或麦克风说话，松手将语音转成文字，接在原有草稿后。上滑可取消，确认后再点发送。\n首次使用听写请允许麦克风权限。可下载离线语音模型，或使用已配置的云端语音服务。"
+  "sha256": "f88e86c70ddc30c734bfed512a63d435ca443a99c853d67cb7fb8d1d55e03267",
+  "changelog": "网页和图片搜索可分别设置，默认各启用 20 个来源，支持直接搜图和从公开网页提取有出处的配图。优化绘本与音频封面检索。首页新增分时插画和打卡星光，长按 AI 输入框时波形跟随声音变化。"
 }
