@@ -1,11 +1,11 @@
 {
-  "versionCode": 281,
-  "versionName": "3.1.165",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk",
+  "versionCode": 282,
+  "versionName": "3.1.166",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.165/xiaoshiguang-v3.1.165-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk"
   ],
-  "sha256": "a1e2caeb7978da5020a51710ab23b9b261648d2da51f7a323df45d19eafb84f7",
-  "changelog": "1. 入口直达与窄屏优化：成长页与阅读统计页直达「成长纪念册」和「长辈看娃相册」；账本首屏直出语音速记、6个月收支趋势图与CSV导出。\n2. 本地全量备份：绘本音频关联、多孩健康档案与习惯星星银行纳入本地完整备份恢复。\n3. 闭环体验升级：听书关联绘本支持直达查看与打卡；App内管理长辈只读相册链接；健康档案支持多孩切换与生日引导；成长纪念册支持4图拼贴与App内长图预览保存；桌面小组件支持无开屏+15分快记、听书播停与首项待办勾完。\n4. 离线连扫与星星银行：新增零AI消耗「连扫 ISBN 条码」批量入库；新增「习惯与星星银行」多习惯打卡及绘本心愿兑换；升级阶梯长期阅读成就。"
+  "sha256": "e4bbf8ac1d60e15bd52736b48f1b65adc1d935915881bdb2aaa9839589c20a4d",
+  "changelog": "修复分享成长相册提示“接口不存在”、收件人打不开网页的问题。拿到链接的人都能免登录查看，不限于长辈。\n新增相册名称、分享范围、有效期和有图记录筛选。默认分享近 30 天的有图记录，7 天后失效。支持预览、复制、分享和撤销。\n浏览器支持大字模式和原图预览。相册会随个人云更新，请只把链接发给信任的人。"
 }
