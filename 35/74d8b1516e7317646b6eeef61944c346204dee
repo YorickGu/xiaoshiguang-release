@@ -1,0 +1,19 @@
+update.json
+  s_622ca67f156177::t_af2c6b46f4c4d4 2-4,6-7,9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "3574d8b1516e7317646b6eeef61944c346204dee",
+  "prompts": {},
+  "sessions": {
+    "s_622ca67f156177": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bbf1-4f66-7191-ae81-5249ff436666",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yaojianggu <yaojianggu@trip.com>"
+    }
+  }
+}
