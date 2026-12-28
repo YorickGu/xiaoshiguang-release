@@ -1,11 +1,11 @@
 {
-  "versionCode": 282,
-  "versionName": "3.1.166",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk",
+  "versionCode": 283,
+  "versionName": "3.1.167",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.166/xiaoshiguang-v3.1.166-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.167/xiaoshiguang-v3.1.167-release.apk"
   ],
-  "sha256": "e4bbf8ac1d60e15bd52736b48f1b65adc1d935915881bdb2aaa9839589c20a4d",
-  "changelog": "修复分享成长相册提示“接口不存在”、收件人打不开网页的问题。拿到链接的人都能免登录查看，不限于长辈。\n新增相册名称、分享范围、有效期和有图记录筛选。默认分享近 30 天的有图记录，7 天后失效。支持预览、复制、分享和撤销。\n浏览器支持大字模式和原图预览。相册会随个人云更新，请只把链接发给信任的人。"
+  "sha256": "36cf79946196b4ab73e91607d3ae4e558b2c2ebe2beab36348872d6aaeac0f93",
+  "changelog": "首页 AI 输入框改为整行输入，思考深度、添加资料和语音操作放在下方。新增推荐绘本、记账、成长日记等快捷入口，点选后可以继续编辑。\n长按 AI 输入框或麦克风说话，松手将语音转成文字，接在原有草稿后。上滑可取消，确认后再点发送。\n首次使用听写请允许麦克风权限。可下载离线语音模型，或使用已配置的云端语音服务。"
 }
