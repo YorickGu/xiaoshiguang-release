@@ -1,11 +1,11 @@
 {
-  "versionCode": 285,
-  "versionName": "3.1.169",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk",
+  "versionCode": 286,
+  "versionName": "3.1.170",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.169/xiaoshiguang-v3.1.169-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk"
   ],
-  "sha256": "8b2353209aa1dd1bad95fdf152c376c9791faa7e3cd549f44a4a157b8fa7b998",
-  "changelog": "搜书来源新增 20 个封面搜索引擎，支持全选、分项开关和失败后单独重试。手动查找与自动补封面共用选择，保留豆瓣等图书专用来源和书目版本核验。网页和图片搜索仍可分别设置。"
+  "sha256": "6e988f5951524dd43a71c915454dd43a03cefd0e0090f2381e09ba71bb36a6d0",
+  "changelog": "知识收藏支持按来源、分类和星标组合筛选，新增最近查看排序。写笔记可省略标题，导入短文本不再重复展示。成长片段按天分组，支持按月跳转、搜索原话和地点、筛选照片。新增笔记和成长片段可暂存本机草稿，照片可调整顺序和封面。"
 }
