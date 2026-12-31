@@ -1,11 +1,11 @@
 {
-  "versionCode": 286,
-  "versionName": "3.1.170",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk",
+  "versionCode": 287,
+  "versionName": "3.1.171",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.170/xiaoshiguang-v3.1.170-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk"
   ],
-  "sha256": "6e988f5951524dd43a71c915454dd43a03cefd0e0090f2381e09ba71bb36a6d0",
-  "changelog": "知识收藏支持按来源、分类和星标组合筛选，新增最近查看排序。写笔记可省略标题，导入短文本不再重复展示。成长片段按天分组，支持按月跳转、搜索原话和地点、筛选照片。新增笔记和成长片段可暂存本机草稿，照片可调整顺序和封面。"
+  "sha256": "982f12b8d733cc1513123de29508c310f186dc34b06aabfab66f2c6ba00e214d",
+  "changelog": "修复音频桌面微件快捷入口及多项安全与稳定性问题，优化页面滑动、冷启动与图片缓存流畅度，精简安装包体积并加固云端与网页端体验。"
 }
