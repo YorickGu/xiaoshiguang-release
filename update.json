@@ -1,11 +1,11 @@
 {
-  "versionCode": 287,
-  "versionName": "3.1.171",
-  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk",
+  "versionCode": 288,
+  "versionName": "3.1.172",
+  "url": "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.172/xiaoshiguang-v3.1.172-release.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk",
-    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.171/xiaoshiguang-v3.1.171-release.apk"
+    "https://gh-proxy.com/https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.172/xiaoshiguang-v3.1.172-release.apk",
+    "https://github.com/YorickGu/xiaoshiguang-release/releases/download/v3.1.172/xiaoshiguang-v3.1.172-release.apk"
   ],
-  "sha256": "982f12b8d733cc1513123de29508c310f186dc34b06aabfab66f2c6ba00e214d",
-  "changelog": "修复音频桌面微件快捷入口及多项安全与稳定性问题，优化页面滑动、冷启动与图片缓存流畅度，精简安装包体积并加固云端与网页端体验。"
+  "sha256": "730532c1076ed5b76057b216b7ba85b13ccb9f7e1de90fc24c5a1fea2b7e40e8",
+  "changelog": "修复应用启动时后台清理任务约束冲突导致的闪退问题，恢复媒体通知资源完整性并优化冷启动稳定性。"
 }
